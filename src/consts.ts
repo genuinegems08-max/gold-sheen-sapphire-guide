@@ -10,8 +10,11 @@
  */
 
 export const SITE = {
-  /** ← CHANGE DOMAIN HERE. No trailing slash. */
-  url: 'https://guide.goldsheensapphire.net',
+  /** ← CHANGE DOMAIN HERE. No trailing slash.
+   *  Set to the address that is ACTUALLY live, so canonical/sitemap are valid and
+   *  Google will index. Switch to https://guide.goldsheensapphire.net once that
+   *  custom domain is connected in Netlify + DNS. */
+  url: 'https://gold-sheen-sapphire-guide.netlify.app',
 
   /** The sibling boutique/showcase site (used only for the "The Collection" outbound link). */
   mainSite: 'https://goldsheensapphire.net',
